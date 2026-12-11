@@ -1,7 +1,7 @@
 // ====== AYARLAR: Supabase > Project Settings > API ======
 const CONFIG = {
-  URL: 'https://kstltvbafrphqpqicjdu.supabase.co',
-  KEY: 'sb_publishable_CSKRBfFr_45t4wQp9FM0Sg_SjiIM9ZZ'   
+  URL: '',
+  KEY: ''   
 };
 // ========================================================
 
