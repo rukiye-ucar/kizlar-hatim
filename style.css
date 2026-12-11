@@ -1,0 +1,55 @@
+:root{
+  --bg:#f6eef1; --card:#fffafb; --rose:#d4a0b0; --rose-d:#b87a8f; --mauve:#a58aa8;
+  --sage:#a9c0b0; --sage-d:#7f9c8a; --ink:#5b4450; --muted:#9b8791;
+  --row:#fff6f8; --row-alt:#faeef2; --changed:#e2b9c6; --line:#ecd9e0;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Nunito',system-ui,sans-serif;line-height:1.5}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;margin:0}
+.wrap{max-width:860px;margin:0 auto;padding:20px 14px 60px}
+header{text-align:center;padding:26px 0 10px}
+header h1{font-size:2rem;color:var(--rose-d)}
+header p{margin:6px 0 0;color:var(--muted)}
+.tabs{display:flex;gap:8px;justify-content:center;margin:18px 0;flex-wrap:wrap}
+.tab{border:0;background:#f0e0e6;color:var(--rose-d);padding:9px 18px;border-radius:20px;font:inherit;font-weight:700;cursor:pointer}
+.tab.on{background:var(--rose);color:#fff}
+.bar{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:16px}
+button{font:inherit;cursor:pointer}
+.btn{border:0;background:var(--mauve);color:#fff;padding:9px 16px;border-radius:12px;font-weight:700}
+.btn:hover{background:#947898}
+.ghost{background:#efe3e8;color:var(--ink)}
+.ghost:hover{background:#e6d5dc}
+.card{background:var(--card);border-radius:18px;padding:14px;box-shadow:0 2px 14px rgba(150,100,120,.10)}
+.sub{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px;margin:0 4px 10px}
+.legend{font-size:.85rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;background:var(--changed);vertical-align:-1px;margin-right:4px}
+table{width:100%;border-collapse:separate;border-spacing:0 4px}
+td{padding:9px 10px;background:var(--row)}
+tr:nth-child(even) td{background:var(--row-alt)}
+tr.changed td{background:var(--changed)}
+td:first-child{border-radius:12px 0 0 12px;font-weight:800;color:var(--rose-d);width:70px}
+td:last-child{border-radius:0 12px 12px 0;text-align:right;width:90px}
+.name{background:none;border:0;color:var(--ink);font-weight:700;padding:0;text-decoration:underline dotted var(--rose);text-underline-offset:3px}
+.free{color:var(--muted);font-style:italic}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--sage-d);cursor:pointer}
+.small{font-size:.82rem;padding:5px 10px;border-radius:10px;border:0;background:var(--sage);color:#fff;font-weight:700}
+.small.x{background:#e3cfd6;color:var(--ink)}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.chip{background:var(--row);border-radius:14px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.chip small{display:block;color:var(--muted)}
+.chip .x{border:0;background:none;color:var(--rose-d);font-size:1.2rem}
+.ov{position:fixed;inset:0;background:rgba(91,68,80,.35);display:flex;align-items:center;justify-content:center;padding:14px;z-index:9}
+.md{background:var(--card);border-radius:20px;padding:22px;max-width:420px;width:100%;max-height:88vh;overflow:auto;box-shadow:0 10px 40px rgba(91,68,80,.25)}
+.md h3{color:var(--rose-d);margin-bottom:10px}
+.md .bt{display:flex;gap:8px;justify-content:flex-end;margin-top:16px}
+.lock{background:#f3e7d9;color:#8a6b4a;border-radius:12px;padding:8px 12px;margin:12px 0 6px;font-size:.9rem;font-weight:700}
+input[type=text],input[type=password],select{width:100%;padding:9px 11px;border:1.5px solid var(--line);border-radius:11px;background:#fff;font:inherit;color:var(--ink);margin:4px 0}
+label{font-size:.9rem;color:var(--muted)}
+.row2{display:flex;gap:8px}
+.hist{margin:8px 0 0;padding:0;list-style:none}
+.hist li{padding:6px 0;border-bottom:1px solid var(--line)}
+.hist .no{color:var(--muted)}
+.toggle{display:flex;gap:10px;align-items:center;background:var(--row-alt);border-radius:12px;padding:10px;margin:10px 0}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:14px;z-index:20}
+:focus-visible{outline:3px solid var(--mauve);outline-offset:2px}
+@media(max-width:520px){td{padding:8px 6px}td:last-child{width:70px}}
